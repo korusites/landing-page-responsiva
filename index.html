@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/styles/styles.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <title>Site da mandy</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+        <i class="fa-solid fa-star" id="nav_logo">mandy</i>
+         <ul id="nav_list">
+           <li class="nav_item active">
+              <a href="#home">Inicio</a>
+           </li>
+           <li class="nav_item">
+              <a href="#fav">Favoritos</a>
+           </li>
+           <li class="nav_item">
+              <a href="#coments">Comentarios</a>
+           </li>
+         </ul>
+
+          <a href="https://wa.me/5591986133474?text=Olá!%20Quero%20fazer%20um%20pedido." class="btn-default" target="_blank">
+           Faça seu pedido
+          </a>
+
+          <button id="mobile-btn">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+        </nav>
+
+        <div id="mobile-menu">
+
+            <ul id="mobile_nav_list">
+           <li class="nav_item">
+              <a href="#home">Inicio</a>
+           </li>
+           <li class="nav_item">
+              <a href="#fav">Cardapio</a>
+           </li>
+           <li class="nav_item">
+              <a href="#coments">Comentarios</a>
+           </li>
+         </ul>
+         
+         <a href="https://wa.me/5591986133474?text=Olá!%20Quero%20fazer%20um%20pedido." class="btn-default" target="_blank">
+           Faça seu pedido
+          </a> 
+        </div>
+    </header>
+
+    <main id="content">
+      <section id="home">
+         <div class="shape"> </div>
+         <div id="cta">
+            <h1 class="title">
+              Bem vindo a DRINK <span>COFFE</span>
+            </h1>
+             <p class="description">
+              Um cantinho mágico pra adoçar sua vida! 
+            </p>
+
+            <div id="cta_buttons">
+               <a href="#fav" class="btn-default"> Cardapio </a>
+               <a href="tel:+91986133474" id="phone_button">
+                  <button class="btn-default">
+                 <i class="fa-solid fa-phone"> </i>
+   
+                  </button>
+                  (91)986133474
+               </a>
+            </div>
+
+            <div class="social-media-buttons">
+             <a href=" https://wa.me/5591986133474">
+               <i class="fa-brands fa-whatsapp"></i>
+             </a>
+             <a href="http://instagram.com/mandyyssz">
+               <i class="fa-brands fa-instagram"></i>
+             </a>
+             <a href="https://youtube.com/@imandyyssz?si=CpRVQsoe2Z3E_jGY">
+               <i class="fa-brands fa-youtube"></i>
+             </a>
+            </div>
+
+         </div>
+         <div id="banner">
+               <img src="src/images/logo2.png" alt="">
+         </div>
+      </section>
+
+      <section id="fav">
+         <h2 class="section-title">  Cardapio </h2>
+         <h3 class="section-subtitle"> Apenas o inicio! em breve teremos mais variedades</h3>
+
+         <div id="dishes"> 
+            <div class="dish">
+               <div class="dish-heart">
+                  <i class="fa-solid fa-heart"> </i>
+               </div>
+               <img src="src/images/dish1.png" alt="">
+                 <h3 class="dish-title">
+                  Chá Verde Gelado
+                 </h3>
+                   <span class="dish-description"> 
+                     Bebida refrescante de chá verde com sabor suave
+                   </span>
+                    <div class="dish-rate">
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                      <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                       <h4>R$15,00</h4>
+                       <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                       </button>
+
+                    </div>
+                     
+            </div>
+             <div class="dish">
+               <div class="dish-heart">
+                  <i class="fa-solid fa-heart"> </i>
+               </div>
+               <img src="src/images/dish2.png" alt="">
+                 <h3 class="dish-title">
+                  Black Ice Milk
+                 </h3>
+                   <span class="dish-description"> 
+                     Leite gelado com cubos de chá preto congelado, sabor refrescante
+                   </span>
+                    <div class="dish-rate">
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                      <span>(1000+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                       <h4>R$12,00</h4>
+                       <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                       </button>
+
+                    </div>
+                     
+            </div>
+             <div class="dish">
+               <div class="dish-heart">
+                  <i class="fa-solid fa-heart"> </i>
+               </div>
+               <img src="src/images/dish3.png" alt="">
+                 <h3 class="dish-title">
+                  Matcha Kiwi Blend
+                 </h3>
+                   <span class="dish-description"> 
+                     Sorvete verde que combina o frescor do kiwi com o aroma do chá
+                   </span>
+                    <div class="dish-rate">
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                      <span>(300+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                       <h4>R$17,00</h4>
+                       <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                       </button>
+
+                    </div>
+                     
+            </div>
+             <div class="dish">
+               <div class="dish-heart">
+                  <i class="fa-solid fa-heart"> </i>
+               </div>
+               <img src="src/images/dish4.png" alt="">
+                 <h3 class="dish-title">
+                  StrawPista Shake
+                 </h3>
+                   <span class="dish-description"> 
+                     Milkshake cremoso de pistache com morango 
+                   </span>
+                    <div class="dish-rate">
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                     <i class="fa-solid fa-star"></i>
+                      <span>(700+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                       <h4>R$20,00</h4>
+                       <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                       </button>
+
+                    </div>
+                     
+            </div>
+         </div>
+
+      </section>
+
+      <section id="coments">
+         <img src="src/images/chefe.png" id="coment_chef" alt="">
+
+         <div id="coments_content">
+            <h2 class="section-title">
+               Avaliações
+            </h2>
+            <h3 class="section-subtitle">
+               O que os clientes falam sobre nós? 
+            </h3>
+
+            <div id="feedbacks">
+               <div class="feedback">
+                   <img src="src/images/coment1.jpg" class="feedback-avatar" alt="">
+
+                   <div class="feedback-content">
+                     <p>
+                        Gatinho de chapeu
+                        <span>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                        </span>
+                     </p>
+                     <p>
+                        miauuuuu miau miauuuuuuuu miau miau miauuu
+                     </p>
+                   </div>
+               </div>
+               <div class="feedback">
+                   <img src="src/images/coment3.png" class="feedback-avatar" alt="">
+
+                   <div class="feedback-content">
+                     <p>
+                        cat clip do rodo
+                        <span>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                        </span>
+                     </p>
+                     <p>
+                        miau miauuuuu miau miau miau ???? MIAUUUU  !!!
+                     </p>
+                   </div>
+               </div>
+            </div>
+
+            <button class="btn-default">
+               Ver mais Avaliações
+            </button>
+         </div>
+      </section>
+    </main>
+
+    <footer>
+       <img src="src/images/wave.svg" alt="">
+
+       <div id="footer_itens">
+         <span id="copyright">
+            &copy 2025 Amanda C. Rosa 
+         </span>
+         
+         <div class="social-media-buttons">
+             <a href=" https://wa.me/5591986133474">
+               <i class="fa-brands fa-whatsapp"></i>
+             </a>
+             <a href="http://instagram.com/mandyyssz">
+               <i class="fa-brands fa-instagram"></i>
+             </a>
+             <a href="https://youtube.com/@imandyyssz?si=CpRVQsoe2Z3E_jGY">
+               <i class="fa-brands fa-youtube"></i>
+             </a>
+            </div>
+
+       </div>
+    </footer>
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>

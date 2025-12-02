@@ -1,0 +1,94 @@
+#coments{
+    min-height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+}
+
+.feedback-avatar {
+  width: 80px;        /* Largura da imagem */
+  height: 80px;       /* Altura da imagem */
+  border-radius: 50%; /* Deixa a imagem redonda */
+  object-fit: cover;  /* Faz a imagem se ajustar sem distorcer */
+}
+
+#coments_chef{
+    width: 100%;
+    max-width: 500px; /* mantém no desktop */
+    height: auto;
+}
+
+#coments .section-subtitle{
+    font-size: 3rem;
+}
+
+#coments_content{
+    width: 50%;
+} 
+
+#feedbacks{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+
+.feedback {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #daabb17a ;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-content p {
+   display: flex;
+   justify-content: space-between;
+}
+
+.feedback-content p span {
+   color: #e9a209   ;
+}
+
+@media screen  and (max-width: 1170px){
+    #coments{
+        flex-direction: column;
+         min-height: auto;
+    }
+    #coments .section-subtitle{
+         text-align: center;
+         font-size: 2.5rem;
+    }
+    #coments_chef{
+        display: none !important;
+    }
+    #coments_content{
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media screen  and (max-width: 600px){
+
+     #coments{
+         min-height: auto;
+    }
+    
+    .feedback{
+        flex-direction: column;
+        
+    }
+    #coments .section-subtitle{
+         font-size: 2rem;
+    }
+    #coments_content{
+        width: 100%;
+    }
+    
+}
